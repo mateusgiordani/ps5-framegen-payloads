@@ -1,0 +1,33 @@
+{
+  "name": "PS5 Frame Generation",
+  "payloads": [
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
+      "version": "v1.3.6",
+      "last_update": "2026-12-08",
+      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
+      "category": "Games",
+      "author": "Lilpez",
+      "description": "Geração de quadros de 30 para 60 FPS para PPSA38500 no PS5 base. Consulte os requisitos do projeto.",
+      "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/v1.3.6/README.md",
+      "source": "https://github.com/Lilpez/LPZ-Framegen"
+    },
+    {
+      "id": "ps5-mvfg",
+      "name": "PS5 MVFG",
+      "filename": "mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+      "version": "v0.9",
+      "last_update": "2026-12-04",
+      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
+      "category": "Games",
+      "author": "Swordpdf",
+      "description": "Geração de quadros para PS5 e PS5 Pro, na variante de sessão única. Consulte os requisitos do release, inclusive o arquivo Lossless.dll.",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/v0.9/README.md",
+      "source": "https://github.com/Swordpdf/ps5-mvfg"
+    }
+  ]
+}
