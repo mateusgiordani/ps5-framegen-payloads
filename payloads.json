@@ -1,5 +1,6 @@
 {
   "name": "PS5 Frame Generation",
+  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "lpz-framegen",
@@ -28,6 +29,21 @@
       "description": "Geração de quadros para PS5 e PS5 Pro, na variante de sessão única. Consulte os requisitos do release, inclusive o arquivo Lossless.dll.",
       "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/v0.9/README.md",
       "source": "https://github.com/Swordpdf/ps5-mvfg"
+    },
+    {
+      "id": "ps5-vicefx",
+      "name": "ViceFX",
+      "filename": "ps5-fg-f7c.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
+      "version": "fsr4-f7c-20261213",
+      "last_update": "2026-12-14",
+      "checksum": "91feaf6f6b4e79e63dd6322d3dc819aa92a6db5be421717fce4f7e0b7de26d14",
+      "category": "Games",
+      "author": "windystrife",
+      "description": "Upscaling FSR4 (SOLIZ LITE e FSR 4.1.2) e geração de quadros x2/x3/x4 para GTA VI (PPSA38500) no PS5 base. Fork do PS5 MVFG; consulte os requisitos do release.",
+      "details_url": "https://raw.githubusercontent.com/windystrife/ps5-vicefx/fsr4-f7c-20261213/README.md",
+      "source": "https://github.com/windystrife/ps5-vicefx",
+      "icon_key": "ps5-vicefx"
     }
   ]
 }
