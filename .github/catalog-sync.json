@@ -1,0 +1,24 @@
+{
+  "release": {
+    "tag": "catalog",
+    "title": "Catálogo automático",
+    "name": "Catálogo de frame generation (automático)"
+  },
+  "payloads": {
+    "lpz-framegen": {
+      "repo": "Lilpez/LPZ-Framegen",
+      "asset": "^lpz_framegen\\.elf$",
+      "include_prerelease": false
+    },
+    "ps5-mvfg": {
+      "repo": "Swordpdf/ps5-mvfg",
+      "asset": "^mvfg120\\.elf$",
+      "include_prerelease": false
+    },
+    "ps5-vicefx": {
+      "repo": "windystrife/ps5-vicefx",
+      "asset": "^ps5-fg-[^/]+\\.elf$",
+      "include_prerelease": false
+    }
+  }
+}

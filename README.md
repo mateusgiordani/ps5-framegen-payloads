@@ -6,16 +6,22 @@ Catálogo de releases de geração de quadros para uso no PS5 Payload Manager. O
 
 `https://github.com/mateusgiordani/ps5-framegen-payloads/releases/latest/download/payloads.json`
 
-| Projeto | Release | Variante |
-| --- | --- | --- |
-| LPZ Framegen | [v1.3.6](https://github.com/Lilpez/LPZ-Framegen/releases/tag/v1.3.6) | PS5 base, PPSA38500 |
-| PS5 MVFG | [v0.9](https://github.com/Swordpdf/ps5-mvfg/releases/tag/v0.9) | PS5 e PS5 Pro, execução de sessão única |
-| ViceFX | [fsr4-f7c-20261213](https://github.com/windystrife/ps5-vicefx/releases/tag/fsr4-f7c-20261213) | PS5 base, PPSA38500, FSR4 com geração de quadros x3/x4 |
+## Atualização automática
+
+O workflow [Sync catalog](.github/workflows/sync-catalog.yml) roda a cada hora e também pode ser disparado manualmente em **Actions → Sync catalog → Run workflow**. Ele consulta o release estável mais recente de cada projeto, atualiza versão, data, link e SHA-256 em `payloads.json` e publica o release `catalog`, que a URL acima sempre resolve como `latest`. Nenhuma configuração nova é necessária no Payload Manager.
+
+| Projeto | Release acompanhado |
+| --- | --- |
+| LPZ Framegen | [último release estável](https://github.com/Lilpez/LPZ-Framegen/releases/latest) |
+| PS5 MVFG | [último release estável](https://github.com/Swordpdf/ps5-mvfg/releases/latest) |
+| ViceFX | [último release estável](https://github.com/windystrife/ps5-vicefx/releases/latest) |
 
 As páginas de release listam os requisitos e a compatibilidade de cada projeto.
 
+Se o Payload Manager ainda mostrar a versão anterior, use **Settings → Repository Cache → Clear Cache** (ou remova e adicione a fonte de novo). Payloads instalados, favoritos e autoload são preservados.
+
 ## Contrato do catálogo
 
-O [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) é a dependência técnica deste catálogo. Consulte a [especificação atual de repositórios personalizados](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md) e a [revisão usada como referência](https://github.com/itsPLK/ps5-payload-manager/blob/f4f014e8a6b7cd33cdf552e38c4e236ebde27a3d/CUSTOM_REPOSITORIES.md). Ao atualizar uma entrada, preserve seu ID e atualize juntos o link com a tag do projeto, a versão, a data e o SHA-256 do arquivo.
+O [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) é a dependência técnica deste catálogo. Consulte a [especificação atual de repositórios personalizados](https://github.com/itsPLK/ps5-payload-manager/blob/main/CUSTOM_REPOSITORIES.md) e a [revisão usada como referência](https://github.com/itsPLK/ps5-payload-manager/blob/f4f014e8a6b7cd33cdf552e38c4e236ebde27a3d/CUSTOM_REPOSITORIES.md). Ao editar uma entrada manualmente, preserve seu ID e atualize juntos o link com a tag do projeto, a versão, a data e o SHA-256 do arquivo. O workflow usa os IDs de `.github/catalog-sync.json` para manter esses campos sincronizados.
 
 O ViceFX usa o ícone do próprio projeto (via `icons.json`); os demais payloads usam os ícones padrão do Payload Manager.
