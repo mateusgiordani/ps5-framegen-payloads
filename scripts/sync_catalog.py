@@ -2,7 +2,7 @@
 """Mantem o payloads.json sincronizado com os releases estaveis dos projetos originais.
 
 Para cada payload configurado em .github/catalog-sync.json, consulta a API do
-GitHub, escolhe o release estavel mais recente que tenha o asset esperado e
+GitHub, escolhe o release estavel mais recente, exige um único asset compatível e
 atualiza url, filename, version, last_update, checksum e details_url.
 
 Uso:
@@ -133,13 +133,17 @@ def pick_release(
             continue
         if release.get("prerelease") and not include_prerelease:
             continue
-        for asset in release.get("assets", []):
-            if pattern.search(asset.get("name", "")):
-                return release, asset
+        assets = release.get("assets", [])
+        matches = [a for a in assets if pattern.fullmatch(a.get("name", ""))]
+        if len(matches) != 1:
+            names = [a.get("name") for a in assets]
+            raise RuntimeError(
+                f"{repo} {release.get('tag_name')}: esperava um arquivo para "
+                f"{asset_pattern!r}, encontrei {len(matches)} em {names}"
+            )
+        return release, matches[0]
 
-    raise RuntimeError(
-        f"{repo}: nenhum release estavel com asset que case com {asset_pattern!r}"
-    )
+    raise RuntimeError(f"{repo}: nenhum release elegível")
 
 
 def sync(catalog: dict[str, Any], config: dict[str, Any], check: bool) -> int:

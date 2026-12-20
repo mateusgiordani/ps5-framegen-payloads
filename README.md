@@ -13,8 +13,10 @@ O workflow [Sync catalog](.github/workflows/sync-catalog.yml) roda a cada hora e
 | Projeto | Release acompanhado |
 | --- | --- |
 | LPZ Framegen | [último release estável](https://github.com/Lilpez/LPZ-Framegen/releases/latest) |
-| PS5 MVFG | [último release estável](https://github.com/Swordpdf/ps5-mvfg/releases/latest) |
+| PS5 FGNG (ex-MVFG) | [último release estável](https://github.com/Swordpdf/ps5-fgng/releases/latest) |
 | ViceFX | [último release estável](https://github.com/windystrife/ps5-vicefx/releases/latest) |
+
+O identificador `ps5-mvfg` foi mantido para o FGNG padrão (MOTION e FSR3). A variante LSFG4 é separada. Se o release estável mais recente não tiver exatamente um arquivo compatível, a sincronização falha e preserva o catálogo publicado.
 
 As páginas de release listam os requisitos e a compatibilidade de cada projeto.
 

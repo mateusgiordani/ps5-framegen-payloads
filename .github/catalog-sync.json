@@ -11,13 +11,13 @@
       "include_prerelease": false
     },
     "ps5-mvfg": {
-      "repo": "Swordpdf/ps5-mvfg",
-      "asset": "^mvfg120\\.elf$",
+      "repo": "Swordpdf/ps5-fgng",
+      "asset": "^ps5-fg-ng-[0-9]+\\.[0-9]+\\.[0-9]+\\.elf$",
       "include_prerelease": false
     },
     "ps5-vicefx": {
       "repo": "windystrife/ps5-vicefx",
-      "asset": "^ps5-fg-[^/]+\\.elf$",
+      "asset": "^ps5-vicefx-[0-9]+\\.[0-9]+\\.[0-9]+\\.elf$",
       "include_prerelease": false
     }
   }
