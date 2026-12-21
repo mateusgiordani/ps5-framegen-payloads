@@ -19,6 +19,11 @@
       "repo": "windystrife/ps5-vicefx",
       "asset": "^ps5-vicefx-[0-9]+\\.[0-9]+\\.[0-9]+\\.elf$",
       "include_prerelease": false
+    },
+    "ps5-helixfx": {
+      "repo": "mateusgiordani/ps5-helixfx",
+      "asset": "^helixfx-external\\.elf$",
+      "include_prerelease": false
     }
   }
 }
