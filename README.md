@@ -15,6 +15,15 @@ O workflow [Sync catalog](.github/workflows/sync-catalog.yml) roda a cada hora e
 | LPZ Framegen | [último release estável](https://github.com/Lilpez/LPZ-Framegen/releases/latest) |
 | PS5 FGNG (ex-MVFG) | [último release estável](https://github.com/Swordpdf/ps5-fgng/releases/latest) |
 | ViceFX | [último release estável](https://github.com/windystrife/ps5-vicefx/releases/latest) |
+| HelixFX | [último release estável](https://github.com/mateusgiordani/ps5-helixfx/releases/latest), somente `helixfx-external.elf` |
+
+### HelixFX no Payload Manager
+
+Adicione a URL acima como repositório personalizado e instale **HelixFX**. Com o jogo fechado, kstuff e elfldr (9021) ativos, execute o payload instalado e abra o jogo. Repita a execução antes de cada nova abertura. A variante residente `-auto` fica fora do catálogo.
+
+O download inclui apenas o ELF. Para upscaling neural, [prepare seus próprios pacotes](https://github.com/mateusgiordani/ps5-helixfx/blob/main/docs/BYOF-GUIDE.md) em `/data/helixsr/`. MOTION e FSR3 dispensam DLL. No jogo, abra o menu com **L1 + R1 + touchpad**.
+
+### Outras variantes
 
 O identificador `ps5-mvfg` foi mantido para o FGNG padrão (MOTION e FSR3). A variante LSFG4 é separada. Se o release estável mais recente não tiver exatamente um arquivo compatível, a sincronização falha e preserva o catálogo publicado.
 

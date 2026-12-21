@@ -18,6 +18,17 @@ class Releases(unittest.TestCase):
         with patch.object(sync, "api_get", return_value=releases):
             return sync.pick_release(source["repo"], source["asset"], False)
 
+    def test_helixfx_standalone_only(self):
+        source = json.loads(sync.CONFIG_PATH.read_text(encoding="utf8"))["payloads"]["ps5-helixfx"]
+        assets = [{"name": "helixfx-external-auto.elf"}, {"name": "SHA256SUMS.txt"}]
+        release = {"assets": assets}
+        with patch.object(sync, "api_get", return_value=[release]):
+            with self.assertRaises(RuntimeError):
+                sync.pick_release(source["repo"], source["asset"], source["include_prerelease"])
+            assets.append({"name": "helixfx-external.elf"})
+            _, asset = sync.pick_release(source["repo"], source["asset"], source["include_prerelease"])
+            self.assertEqual(asset["name"], "helixfx-external.elf")
+
     def test_standard(self):
         name = "ps5-fg-ng-1.1.0.elf"
         _, asset = self.pick("ps5-fg-ng-1.1.0-lsfg4.elf", name + ".sha256", name)
