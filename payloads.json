@@ -49,14 +49,14 @@
       "id": "ps5-helixfx",
       "name": "HelixFX",
       "filename": "helixfx-external.elf",
-      "url": "https://github.com/mateusgiordani/ps5-helixfx/releases/download/v1.4.3b/helixfx-external.elf",
-      "version": "v1.4.3b",
+      "url": "https://github.com/mateusgiordani/ps5-helixfx/releases/download/v1.4.3c/helixfx-external.elf",
+      "version": "v1.4.3c",
       "last_update": "2026-12-27",
-      "checksum": "14536960d7ab3de7387ff834bfef23ac826b3052d2f9030d06e4d5fc06b8371b",
+      "checksum": "dabed44a700c1db71a986046557f6f59bfed96edda82a5f4082f74aebca05b29",
       "category": "Games",
       "author": "mateusgiordani",
       "description": "Com kstuff ativo e o jogo fechado, execute antes de cada partida. Ativa na próxima abertura do jogo. Modelos e DLL opcionais por conta do usuário (BYOF).",
-      "details_url": "https://raw.githubusercontent.com/mateusgiordani/ps5-helixfx/v1.4.3b/README.md",
+      "details_url": "https://raw.githubusercontent.com/mateusgiordani/ps5-helixfx/v1.4.3c/README.md",
       "source": "https://github.com/mateusgiordani/ps5-helixfx"
     }
   ]
